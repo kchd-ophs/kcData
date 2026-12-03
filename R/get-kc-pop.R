@@ -86,8 +86,7 @@
 #'   year = 2020,
 #'   vars = "P12_001N",
 #'   var_match = "fixed",
-#'   geoids = geoid_block,
-#'   county = geoid$county$county_fips
+#'   geoids = geoid_block
 #' )
 #' }
 #'
